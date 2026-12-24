@@ -1,0 +1,33 @@
+aid: mcpfax-de
+name: mcpfax (PIT Webservices GmbH)
+description: 'mcpfax (PIT Webservices GmbH) is a company surfaced via the API Evangelist harvest backlog
+  (source: new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/mcpfax-de/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://mcpfax.de
+- type: Documentation
+  url: https://mcpfax.de/connect.php?lang=en
+x-submission-notes: 'OWNER SUBMISSION. OpenAPI spec: https://mcpfax.de/openapi.json | Hosted MCP server
+  (Streamable HTTP, OAuth 2.1 / Bearer API key): https://mcpfax.de/mcp | GitHub: https://github.com/Ploetzeneder/mcpfax
+  mcpfax is an Austrian, GDPR-compliant online fax service and hosted Model Context Protocol (MCP) server
+  by PIT Webservices GmbH. Send real faxes to 190+ countries directly from Claude, ChatGPT, Cursor, VS
+  Code, via REST API, in the browser, or via email-to-fax. Supports PDF, DOCX, JPG, PNG, and plain text;
+  shows pag'
+x-submission-probe: 2026-12-24 root 200, invented path 200; docs-given 200 html 15552; https://mcpfax.de/openapi.json
+  200 openapi ops~9; https://mcpfax.de/mcp 401  0; https://github.com/Ploetzeneder/mcpfax 200 html 59985
