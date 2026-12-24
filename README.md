@@ -1,4 +1,4 @@
-# mcpfax (PIT Webservices GmbH)
+# mcpfax
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,68 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-mcpfax (PIT Webservices GmbH) is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+mcpfax (mcpfax.de) is an online fax service operated by PIT Webservices GmbH of Groß-Enzersdorf, Austria. It sends faxes to international destinations from AI assistants such as Claude and ChatGPT through a hosted Model Context Protocol (MCP) server, from a REST API with code examples, from a browser, and through Zapier, Make and n8n integrations. Billing is prepaid per page with no subscription.
 
-**Areas:** Company
+**Areas:** Company · Fax · Online Fax · MCP · Model Context Protocol · Messaging · Communications · Austria
 
-## mcpfax (PIT Webservices GmbH) on APIs.io
+## mcpfax on APIs.io
 
-Everything profiled for mcpfax (PIT Webservices GmbH) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mcpfax-de/](https://apis.io/providers/mcpfax-de/)** — or go straight to one of the APIs or properties below.
+Everything profiled for mcpfax is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mcpfax-de/](https://apis.io/providers/mcpfax-de/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [mcpfax Balance API](https://apis.io/apis/mcpfax-de/mcpfax-de-balance-api/) — The Balance API from mcpfax, for balance.
+- [mcpfax Contacts API](https://apis.io/apis/mcpfax-de/mcpfax-de-contacts-api/) — The Contacts API from mcpfax, for contacts.
+- [mcpfax Fax API](https://apis.io/apis/mcpfax-de/mcpfax-de-fax-api/) — The Fax API from mcpfax, for fax.
+- [mcpfax Faxes API](https://apis.io/apis/mcpfax-de/mcpfax-de-faxes-api/) — The Faxes API from mcpfax, for faxes.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [mcpfax Agentic Access](https://apis.io/agentic-access/mcpfax-de/mcpfax-de-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [mcpfax Openapi Overlay](https://apis.io/overlays/mcpfax-de/mcpfax-de-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [mcpfax API Rules](https://apis.io/rules/mcpfax-de/mcpfax-de-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [mcpfax Authentication](https://apis.io/security/mcpfax-de/mcpfax-de-authentication/)
+- [mcpfax Domain Security](https://apis.io/security/mcpfax-de/mcpfax-de-domain-security/)
+- [mcpfax Vulnerability Disclosure](https://apis.io/security/mcpfax-de/mcpfax-de-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [mcpfax Scopes](https://apis.io/scopes/mcpfax-de/mcpfax-de-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [mcpfax Plans Pricing](https://apis.io/plans/mcpfax-de/mcpfax-de-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [mcpfax Rate Limits](https://apis.io/rate-limits/mcpfax-de/mcpfax-de-rate-limits/)
 
 ## Where to find this API
 
@@ -78,16 +133,66 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://mcpfax.de)
 - [Documentation](https://mcpfax.de/connect.php?lang=en)
+- [Getting started](https://mcpfax.de/guide.php)
+- [API reference](https://mcpfax.de/api.php)
+- [Pricing](https://mcpfax.de/pricing.php)
+- [Sign up](https://mcpfax.de/register.php)
+- [Terms of service](https://mcpfax.de/legal.php?p=agb)
+- [Privacy policy](https://mcpfax.de/legal.php?p=datenschutz)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/mcpfax-de/](https://apis.io/providers/mcpfax-de/).
+**Kin Score 57.9** — strong · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 45.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 66.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 56.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mcpfax-de/](https://apis.io/providers/mcpfax-de/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for mcpfax (PIT Webservices GmbH): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for mcpfax: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
